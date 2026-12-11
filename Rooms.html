@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="./rooms.css">
+</head>
+<body>
+   <div class="page-shell">
+      <header class="topbar">
+        <div class="nav-wrap">
+          <div class="brand-box">
+            <div class="brand-mark">PH</div>
+          </div>
+
+          <nav class="main-nav" aria-label="Main navigation">
+                        <button onclick="navClose()">
+                            <i class="fa-solid fa-xmark"></i>
+                        </button>
+            <a href="./about us.html">About Us</a>
+            <a href="./Rooms.html">Rooms &amp; Suites</a>
+            <a href="./blogs.html">Blogs</a>
+            <a href="./meetings.html">Meetings &amp; Events</a>
+          </nav>
+
+                    <button onclick="openNav()">
+                        <i class="fa-solid fa-bars-staggered"></i>
+                    </button>
+        </div>
+        </header>
+
+        <section class="hero-section">
+        <div class="hero-content">
+            <span class="accommodation-tag">Accommodation</span>
+            <h1>Hotel Rooms In Port Harcourt</h1>
+            <p>discover our room types in port harcourt, featuring tastefully furnishing and complete equipment. view room rates here.</p>
+        </div>
+    </section>
+
+    <section>
+       <div class="page-container">
+        
+        <!-- Main Layout Grid -->
+        <div class="main-grid">
+            
+            <!-- Sidebar / Filters Section -->
+            <aside class="sidebar">
+                <h2 class="sidebar-title">Filters</h2>
+
+                <!-- Stay Purpose Filter -->
+                <div class="filter-group">
+                    <label class="filter-label">Stay Purpose</label>
+                    <div class="pill-container">
+                        <button class="pill-btn">Business</button>
+                        <button class="pill-btn">Leisure</button>
+                        <button class="pill-btn">Family</button>
+                        <button class="pill-btn">Honeymoon</button>
+                        <button class="pill-btn">Group</button>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <!-- Capacity Filter -->
+                <div class="filter-group">
+                    <label class="filter-label">Capacity</label>
+                    <div class="capacity-container">
+                        <button class="capacity-btn">2</button>
+                        <button class="capacity-btn">3</button>
+                        <button class="capacity-btn">4</button>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <!-- Bed Type Filter -->
+                <div class="filter-group">
+                    <label class="filter-label">Bed Type</label>
+                    <select class="select-dropdown">
+                        <option selected>King Bed</option>
+                        <option>Queen Bed</option>
+                        <option>Twin Bed</option>
+                        <option>Single Bed</option>
+                    </select>
+                </div>
+
+                <hr class="divider">
+
+                <!-- View Filter -->
+                <div class="filter-group">
+                    <label class="filter-label">View</label>
+                    <div class="pill-container">
+                        <button class="pill-btn">City</button>
+                        <button class="pill-btn">Pool</button>
+                        <button class="pill-btn">Garden</button>
+                    </div>
+                </div>
+
+                <hr class="divider">
+
+                <!-- Features Filter -->
+                <div>
+                    <label class="filter-label">Features</label>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="checkbox-input">
+                            <span>Bathrobe (On Request)</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="checkbox-input">
+                            <span>Coffee Making Amenities</span>
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="checkbox-input">
+                            <span>Private Balcony</span>
+                        </label>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Content Section -->
+            <main>
+                
+                <!-- Section Header & Sort Button -->
+                <div class="content-header">
+                    <h1 class="page-title">Our Rooms</h1>
+                    <button class="sort-btn">
+                        <svg class="sort-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4h13M3 8h9m-9 4h6m4 0l4-4m0 0l4 4m-4-4v12"></path></svg>
+                        <span>Sort by</span>
+                    </button>
+                </div>
+
+                <!-- Rooms Grid (11 Containers) -->
+                <div class="rooms-grid">
+                    
+                    <!-- 1. Garden Premier Room -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Garden Premier Room" class="card-img">
+                                <span class="price-badge">From ₦210,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Garden Premier Room</h3>
+                                <div class="room-specs">
+                                    <span>📐 30m²</span>
+                                    <span>🛏️ King Bed</span>
+                                    <span>👤 2 Adults</span>
+                                </div>
+                                <p class="room-desc">Nestled in a tranquil corner of the property, the Garden Premier harmonizes modern comfort with a calming natural outlook...</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 2. Premium Executive -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Premium Executive" class="card-img">
+                                <span class="price-badge">From ₦210,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Premium Executive</h3>
+                                <div class="room-specs">
+                                    <span>📐 30m²</span>
+                                    <span>🛏️ King Bed</span>
+                                    <span>👤 2 Adults</span>
+                                </div>
+                                <p class="room-desc">A refined guestroom offering a King bed, work desk, and private balcony overlooking the city skyline...</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Deluxe Ocean Suite -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=800&q=80" alt="Deluxe Ocean Suite" class="card-img">
+                                <span class="price-badge">From ₦280,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Deluxe Ocean Suite</h3>
+                                <div class="room-specs">
+                                    <span>📐 45m²</span>
+                                    <span>🛏️ King Bed</span>
+                                    <span>👤 3 Adults</span>
+                                </div>
+                                <p class="room-desc">Wake up to breathtaking ocean views in this spacious suite featuring luxury interiors and modern amenities.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 4. Classic Twin Room -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?auto=format&fit=crop&w=800&q=80" alt="Classic Twin Room" class="card-img">
+                                <span class="price-badge">From ₦175,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Classic Twin Room</h3>
+                                <div class="room-specs">
+                                    <span>📐 28m²</span>
+                                    <span>🛏️ Twin Beds</span>
+                                    <span>👤 2 Adults</span>
+                                </div>
+                                <p class="room-desc">Comfortable and cozy room with twin beds, ideal for friends or colleagues traveling together.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 5. Superior Poolside Room -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=800&q=80" alt="Superior Poolside Room" class="card-img">
+                                <span class="price-badge">From ₦230,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Superior Poolside Room</h3>
+                                <div class="room-specs">
+                                    <span>📐 32m²</span>
+                                    <span>🛏️ Queen Bed</span>
+                                    <span>👤 2 Adults</span>
+                                </div>
+                                <p class="room-desc">Directly overlooking the glistening swimming pool, this room combines scenic views with ultimate relaxation.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 6. Presidential Suite -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=800&q=80" alt="Presidential Suite" class="card-img">
+                                <span class="price-badge">From ₦450,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Presidential Suite</h3>
+                                <div class="room-specs">
+                                    <span>📐 75m²</span>
+                                    <span>🛏️ King Bed</span>
+                                    <span>👤 4 Adults</span>
+                                </div>
+                                <p class="room-desc">The pinnacle of luxury featuring a separate living area, private dining space, and premium custom furnishings.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 7. Executive Business Room -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=800&q=80" alt="Executive Business Room" class="card-img">
+                                <span class="price-badge">From ₦240,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Executive Business Room</h3>
+                                <div class="room-specs">
+                                    <span>📐 35m²</span>
+                                    <span>🛏️ King Bed</span>
+                                    <span>👤 2 Adults</span>
+                                </div>
+                                <p class="room-desc">Designed with professionals in mind, featuring high-speed internet, ergonomic workspace, and quiet ambiance.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 8. Family Connecting Room -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Family Connecting Room" class="card-img">
+                                <span class="price-badge">From ₦320,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Family Connecting Room</h3>
+                                <div class="room-specs">
+                                    <span>📐 55m²</span>
+                                    <span>🛏️ Multi Beds</span>
+                                    <span>👤 4 Adults</span>
+                                </div>
+                                <p class="room-desc">Two interconnected rooms providing ample space, privacy, and comfort for the whole family during vacation.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 9. Honeymoon Hideaway Suite -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1540518614846-7ede433c4ef0?auto=format&fit=crop&w=800&q=80" alt="Honeymoon Hideaway Suite" class="card-img">
+                                <span class="price-badge">From ₦350,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Honeymoon Hideaway Suite</h3>
+                                <div class="room-specs">
+                                    <span>📐 50m²</span>
+                                    <span>🛏️ King Bed</span>
+                                    <span>👤 2 Adults</span>
+                                </div>
+                                <p class="room-desc">Romantically styled suite featuring special mood lighting, a round bathtub, and scenic balcony views.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 10. Cozy Urban Single -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80" alt="Cozy Urban Single" class="card-img">
+                                <span class="price-badge">From ₦140,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Cozy Urban Single</h3>
+                                <div class="room-specs">
+                                    <span>📐 22m²</span>
+                                    <span>🛏️ Single Bed</span>
+                                    <span>👤 1 Adult</span>
+                                </div>
+                                <p class="room-desc">Compact and well-appointed space perfect for solo travelers looking for efficiency and comfort.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                    <!-- 11. Panoramic Penthouse -->
+                    <div class="room-card">
+                        <div>
+                            <div class="card-img-container">
+                                <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=800&q=80" alt="Panoramic Penthouse" class="card-img">
+                                <span class="price-badge">From ₦500,000</span>
+                            </div>
+                            <div class="card-body">
+                                <h3 class="room-title">Panoramic Penthouse</h3>
+                                <div class="room-specs">
+                                    <span>📐 90m²</span>
+                                    <span>🛏️ King Bed</span>
+                                    <span>👤 3 Adults</span>
+                                </div>
+                                <p class="room-desc">Top-floor luxury suite offering panoramic skyline views, open-air terrace lounge, and upscale amenities.</p>
+                            </div>
+                        </div>
+                        <div class="card-footer">
+                            <a href="#" class="details-link"><span>Discover Details</span> &gt;</a>
+                        </div>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+
+    </section>
+   
+
+   
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Most Popular Facilities - Presidential Hotel</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Full-Size Standalone Facilities Section -->
+    <section class="facilities-section">
+        <div class="facilities-container">
+            
+            <!-- Top Content Grid -->
+            <div class="facilities-top-grid">
+                
+                <!-- Left Column: Title & Description -->
+                <div class="facilities-info">
+                    <span class="facilities-tag">Comfortable stay experience</span>
+                    <h2 class="facilities-title">Most popular facilities</h2>
+                    <p class="facilities-desc">
+                        Rooms have a bathroom with a bathtub or shower, cable TV, free WiFi, and a mini bar. Most are carpeted, some have parquet flooring.
+                    </p>
+                </div>
+
+                <!-- Right Column: 2-Column Bulleted List -->
+                <div class="facilities-list-grid">
+                    <!-- Left Sub-List -->
+                    <ul class="facilities-list">
+                        <li>High Quality Bed</li>
+                        <li>Flat Screen TV</li>
+                        <li>Bathroom with Shower</li>
+                        <li>Bathrobes</li>
+                        <li>Smart Refrigerator</li>
+                        <li>Bluetooth Speaker</li>
+                        <li>Espresso Machine</li>
+                        <li>Electric Kettle</li>
+                        <li>Furnished Balcony</li>
+                    </ul>
+                    <!-- Right Sub-List -->
+                    <ul class="facilities-list">
+                        <li>Free WiFi</li>
+                        <li>Air Conditioning</li>
+                        <li>Mini Bar</li>
+                        <li>Dining Table</li>
+                        <li>Laundry</li>
+                        <li>24-Hour Security</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Testimonial Banner Section -->
+            <div class="facilities-banner">
+                <div class="banner-overlay">
+                    <div class="banner-content">
+                        <p class="banner-quote">
+                            “Everything here was great: the staff, the room layout, the property amenities with indoor pool, and the quality of the food. But the high point is the view from the mountains.”
+                        </p>
+                        <span class="banner-author">Anna Williams – TripAdvisor</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+     <!-- NEWSLETTER + FOOTER SECTION -->
+    <footer class="hotel-footer">
+      <!-- Newsletter -->
+      <section class="newsletter">
+        <h2>Stay in the Know</h2>
+
+        <p>
+          Join our mailing list to receive VIP event invitations, exclusive
+          seasonal offers, and the
+          <br />
+          latest news from LIMPOPO SPRING HOTEL.
+        </p>
+
+        <form class="newsletter-form" action="https://formsubmit.co/amoja122@gmail.com" method="POST">
+          <input
+            type="email"
+            placeholder="Email Address"
+            aria-label="Email Address"
+          />
+
+          <button type="submit" aria-label="Subscribe">
+            <span>→</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Footer Links -->
+      <section class="footer-links">
+        <!-- Column 1 -->
+        <div class="footer-column">
+          <a href="#">About Us</a>
+          <a href="#">Rooms &amp; Suites</a>
+          <a href="#">Amenities</a>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-column">
+          <a href="#">Dining</a>
+          <a href="#">Meetings &amp; Events</a>
+          <a href="#">Blogs</a>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Column 3 -->
+        <div class="footer-column">
+          <a href="#">Contact Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-column social-links">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+        </div>
+      </section>
+
+      <!-- Copyright -->
+      <div class="copyright">
+        © 2026 LIMPOPO SPRING HOTEL. All rights reserved.
+      </div>
+    </footer>
+
+</body>
+</html>
+
+        
+        
+
+         
+</body>
+    <script src="hotel.js"></script>
+</html>

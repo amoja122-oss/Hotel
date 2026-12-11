@@ -1,0 +1,691 @@
+body {
+  font-family: "Open Sans", Arial, sans-serif;
+  background: #efefef;
+  color: #1f1f1f;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+.page-shell {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f3f1;
+  margin: 0;
+  padding: 0;
+}
+
+.topbar {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  right: 0;
+  z-index: 15;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-wrap {
+  width: 90%;
+  max-width: 1240px;
+  height: 78px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 18px 0 18px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.13);
+}
+
+.brand-box {
+  width: 58px;
+  height: 58px;
+  background: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ececec;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.04);
+}
+
+.brand-mark {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #d93333 0%, #c31616 100%);
+  color: #fff;
+  font-size: 18px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Playfair Display", serif;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  flex: 1;
+}
+
+.main-nav a {
+  color: #1a1a1a;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 24px;
+  background: linear-gradient(180deg, #d62d2d 0%, #c91414 100%);
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 999px;
+  box-shadow: 0 8px 22px rgba(205, 35, 35, 0.25);
+}
+
+/* About Hero Section */
+.about-hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background:
+    linear-gradient(rgba(180, 30, 20, 0.85), rgba(180, 30, 20, 0.65)),
+    url("hotel-bg.jpg") no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 100px 20px 0 20px;
+  box-sizing: border-box;
+}
+
+.hero-content {
+  max-width: 900px;
+}
+
+.hero-subtitle {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #f39c12;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+.about-hero h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.about-hero p {
+  font-size: 18px;
+  font-weight: 400;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.5;
+  color: #f9f9f9;
+}
+
+
+.brief-history-section {
+  padding: 80px 20px;
+  background-color: #f4f4f4; /* Adjust background tone if needed to match your page */
+}
+
+.history-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.history-images {
+  flex: 1;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.img-large {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.img-small {
+  width: 65%;
+  max-width: 280px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  align-self: flex-end;
+  margin-top: -50px; /* Creates the overlapping collage effect seen in the image */
+  position: relative;
+  z-index: 2;
+}
+
+.history-text {
+  flex: 1;
+}
+
+.history-text h2 {
+  font-size: 38px;
+  font-weight: 500;
+  color: #2c2c2c;
+  margin-bottom: 25px;
+  font-family: serif;
+}
+
+.history-text p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #555555;
+  margin-bottom: 20px;
+}
+
+/* Base Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    color: #ffffff;
+}
+
+/* Section Background with Dark Overlay simulating the city night view */
+.experience-section {
+    position: relative;
+    background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.90)), 
+                url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1920&q=80') no-repeat center center/cover;
+    padding: 80px 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Section Header */
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.pre-header {
+    display: block;
+    color: #eab308; /* Golden accent color matching image */
+    font-size: 0.95rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.main-title {
+    font-size: 2.25rem;
+    font-weight: 400;
+    color: #ffffff;
+    letter-spacing: -0.015em;
+}
+
+/* Grid Layout (3 columns on desktop, 1 on mobile) */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+}
+
+@media (min-width: 768px) {
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .features-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* Individual Feature Card */
+.feature-card {
+    background-color: rgba(30, 41, 59, 0.75); /* Translucent dark card style */
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 36px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.feature-card:hover {
+    background-color: rgba(30, 41, 59, 0.9);
+    transform: translateY(-4px);
+}
+
+/* Icon Box Style */
+.icon-box {
+    width: 54px;
+    height: 54px;
+    background-color: rgba(239, 68, 68, 0.15); /* Soft reddish accent tint for icon bg */
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.feature-icon {
+    width: 26px;
+    height: 26px;
+    color: #f87171; /* Accent red icon tone */
+}
+
+/* Card Content Typography */
+.card-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.card-desc {
+    font-size: 0.9rem;
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+/* Base Resets */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #ffffff;
+    color: #374151;
+}
+
+/* Section Layout */
+.faq-section {
+    padding: 60px 80px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.faq-container {
+    max-width: 1100px;
+    width: 100%;
+}
+
+/* Header Styling */
+.faq-header {
+    margin-bottom: 35px;
+}
+
+.faq-tag {
+    display: block;
+    color: #c05621; /* Terracotta/brownish-orange shade */
+    font-size: 0.95rem;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.faq-title {
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: #1a202c;
+    margin-bottom: 10px;
+    letter-spacing: -0.02em;
+}
+
+.faq-subtitle {
+    font-size: 1.05rem;
+    color: #4a5568;
+    font-weight: 400;
+}
+
+/* Cards Stack */
+.faq-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+/* Individual Card Styling */
+.faq-card {
+    background-color: #f7f7f8; /* Soft grayish card background tone */
+    border-radius: 16px;
+    padding: 28px 36px;
+}
+
+/* Card Content Typography */
+.faq-question {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #1a202c;
+    margin-bottom: 6px;
+}
+
+.faq-answer {
+    font-size: 0.95rem;
+    color: #4a5568;
+    line-height: 1.5;
+}
+
+/* Bottom Presidential Experience Banner Box */
+.experience-banner {
+    background-color: #f3d4cb; /* Soft warm pink/peach tint matching the screenshot banner */
+    border-radius: 16px;
+    padding: 40px;
+    margin-top: 24px;
+}
+
+.banner-title {
+    font-size: 1.75rem;
+    font-weight: 400;
+    color: #2d3748;
+    margin-bottom: 12px;
+}
+
+.banner-desc {
+    font-size: 0.95rem;
+    color: #4a5568;
+    line-height: 1.6;
+}
+
+.newsletter {
+    text-align: center;
+    padding: 80px 5% 70px;
+}
+
+.newsletter h2 {
+    margin: 0 0 22px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 48px;
+    font-weight: 400;
+    color: #333333;
+    line-height: 1.2;
+}
+
+.newsletter p {
+    margin: 0;
+    color: #777777;
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.45;
+}
+
+
+/* ==============================
+   NEWSLETTER FORM
+================================ */
+
+.newsletter-form {
+    width: 100%;
+    max-width: 1250px;
+    height: 64px;
+    margin: 75px auto 0;
+
+    display: flex;
+    align-items: center;
+
+    background: #f7f7f7;
+    border-radius: 40px;
+
+    overflow: hidden;
+}
+
+.newsletter-form input {
+    flex: 1;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    padding: 0 25px;
+
+    font-size: 16px;
+    color: #555555;
+}
+
+.newsletter-form input::placeholder {
+    color: #999999;
+}
+
+
+/* Subscribe Button */
+
+.newsletter-form button {
+    width: 92px;
+    height: 48px;
+
+    margin-right: 7px;
+
+    border: none;
+    border-radius: 30px;
+
+    background: #c54848;
+
+    color: white;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.3s ease;
+}
+
+.newsletter-form button:hover {
+    background: #a93636;
+}
+
+.newsletter-form button span {
+    font-size: 28px;
+    font-weight: 300;
+    line-height: 1;
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   FOOTER LINKS
+================================ */
+
+.footer-links {
+    width: 100%;
+    max-width: 1320px;
+
+    margin: 15px auto 0;
+    padding: 0 5%;
+
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1fr
+        1px
+        1fr
+        0.7fr;
+
+    column-gap: 55px;
+
+    align-items: start;
+}
+
+
+/* Footer Columns */
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-column a {
+    text-decoration: none;
+
+    color: #555555;
+
+    font-size: 17px;
+    font-weight: 400;
+
+    transition: 0.3s ease;
+}
+
+.footer-column a:hover {
+    color: #c54848;
+}
+
+
+/* ==============================
+   DIVIDER
+================================ */
+
+.footer-divider {
+    width: 1px;
+    height: 128px;
+
+    background: #aaaaaa;
+
+    justify-self: center;
+}
+
+
+/* ==============================
+   SOCIAL LINKS
+================================ */
+
+.social-links {
+    padding-left: 5px;
+}
+
+
+/* ==============================
+   COPYRIGHT
+================================ */
+
+.copyright {
+    text-align: center;
+
+    margin-top: 70px;
+    padding-bottom: 35px;
+
+    color: #555555;
+
+    font-size: 16px;
+    font-weight: 400;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 900px) {
+
+    .newsletter {
+        padding: 60px 5% 50px;
+    }
+
+    .newsletter h2 {
+        font-size: 40px;
+    }
+
+    .newsletter p {
+        font-size: 15px;
+    }
+
+    .newsletter p br {
+        display: none;
+    }
+
+    .newsletter-form {
+        margin-top: 50px;
+    }
+
+    .footer-links {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 45px;
+        column-gap: 40px;
+    }
+
+    .footer-divider {
+        display: none;
+    }
+
+    .social-links {
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .main-nav {
+        position: absolute;
+        background: rgba(255, 255, 255, 0.97);
+        height: 60vh;
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        left: 0;
+        top: 75px;
+    }
+
+    .nav-wrap {
+        border-radius: 0 !important;
+    }
+
+    .topbar {
+        top: 0;
+    }
+
+    .brand-mark {
+        border-radius: 0 !important;
+    }
+}
+

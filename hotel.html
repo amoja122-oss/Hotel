@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Limpopo Spring Hotel - About</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="hotel.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="nav-wrap">
+          <div class="brand-box">
+            <div class="brand-mark">PH</div>
+          </div>
+
+          <nav class="main-nav" aria-label="Main navigation">
+            <button onclick="navClose()">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+            <a href="./about us.html">About Us</a>
+            <a href="./Rooms.html">Rooms &amp; Suites</a>
+            <a href="./blogs.html">Blogs</a>
+            <a href="./meetings.html">Meetings &amp; Events</a>
+          </nav>
+
+          <!-- <a href="./contact.html" class="contact-btn">Contact us</a> -->
+
+          <button onclick="openNav()">
+            <i class="fa-solid fa-bars-staggered"></i>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Welcome to <span>Limpopo Spring Hotel</span></h1>
+          <p>EXPERIENCE A COMFORTABLE STAY IN PORT HARCOURT</p>
+          <a href="./Rooms.html">
+            <button class="book-btn" onclick="openModal()">
+            Book Your Stay <span>›</span>
+          </button>
+          </a>
+        </div>
+
+        <div class="hero-footer">
+          <div class="tag-left">LIMPOPO SPRING HOTEL</div>
+          <div class="tag-right">Luxury · Leisure · Legacy</div>
+        </div>
+
+        <!-- <div class="modal">
+          <h3>My modal</h3>
+          <button onclick="closeModal()">close</button>
+        </div> -->
+      </section>
+
+      <main class="about-page">
+        <section class="about-grid">
+          <div class="about-copy">
+            <h1>Experience a Comfortable<br class="mobile-break" />Stay in Port Harcourt</h1>
+
+            <p>
+              At the heart of Port Harcourt, just minutes from the airport and
+              the bustling business district, Limpopo spring hotel stands as the
+              city's distinguished address. With five-star rooms, executive
+              suites, world-class dining, and vibrant nightlife, it is the
+              destination of choice for both business and leisure travelers.
+            </p>
+
+            <p>
+              Whether hosting a grand celebration, attending a prestigious
+              conference, or simply unwinding poolside, every experience
+              reflects true Comfortable luxury. Guests may rejuvenate at the
+              fitness center, enjoy a spirited match on the tennis courts, or
+              savor an array of global cuisines at our renowned restaurants.
+            </p>
+
+            <p>
+              As evening unfolds, while the Bush Bar offers an inviting space to
+              relax beneath the stars.
+            </p>
+
+            <div class="closing-line">
+              Enter a world where prestige, culture,<br />
+              and comfort come together.
+            </div>
+          </div>
+
+          <div class="about-visual">
+            <div class="photo-card">
+              <img
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80"
+                alt="Hotel resort pool area with people relaxing"
+              />
+              <div class="photo-overlay">
+                <p>
+                  Delight in Nigeria's vibrant culture, from its culinary
+                  treasures to its art and music, all served with five-star
+                  elegance.
+                </p>
+                <a href="./Rooms.html" class="book-btn">Book Your Stay <span>›</span></a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <main class="rooms-showcase">
+        <div class="rooms-scene" id="roomsScene">
+          <div class="slide active" data-index="0">
+            <div class="room-left-copy">
+              <div class="eyebrow">Our Signature Rooms</div>
+              <h2 style="margin-top: 40px;">Suites Designed for Life's Moments</h2>
+            </div>
+
+            <div class="room-right-copy">
+              <p>A stay defined by prestige and exclusivity.</p>
+            </div>
+
+            <div class="room-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80"
+                alt="Luxury hotel bedroom"
+              />
+            </div>
+
+            <div class="room-card">
+              <h3>Royal Suite</h3>
+              <p>
+                Spacious and elegantly designed, ideal for the discerning
+                business traveler.
+              </p>
+            </div>
+          </div>
+
+          <div class="slide" data-index="1">
+            <div class="room-left-copy">
+              <div class="eyebrow">Executive Comfort</div>
+              <h2 style="margin-top: 40px;">Modern Luxury for Restful Nights</h2>
+            </div>
+
+            <div class="room-right-copy">
+              <p>Thoughtful design for work and leisure.</p>
+            </div>
+
+            <div class="room-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1400&q=80"
+                alt="Elegant hotel room with bed"
+              />
+            </div>
+
+            <div class="room-card">
+              <h3>Executive Room</h3>
+              <p>
+                A refined atmosphere with serene comfort, tailored for business
+                and downtime alike.
+              </p>
+            </div>
+          </div>
+
+          <div class="slide" data-index="2">
+            <div class="room-left-copy">
+              <div class="eyebrow">Private Retreat</div>
+              <h2 style="margin-top: 40px;">Stay in Style, Live in Comfort</h2>
+            </div>
+
+            <div class="room-right-copy">
+              <p>Elevated hospitality at every moment.</p>
+            </div>
+
+            <div class="room-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1400&q=80"
+                alt="Luxury hotel suite with decor"
+              />
+            </div>
+
+            <div class="room-card">
+              <h3>Signature Suite</h3>
+              <p>
+                Elegant interiors, rich textures, and an atmosphere made for
+                memorable stays.
+              </p>
+            </div>
+          </div>
+
+          <div class="slide" data-index="3">
+            <div class="room-left-copy">
+              <div class="eyebrow">Golden Serenity</div>
+              <h2 style="margin-top: 30px;">Rest, Recharge, and Reimagine</h2>
+            </div>
+
+            <div class="room-right-copy">
+              <p>Luxury tailored to your rhythm.</p>
+            </div>
+
+            <div class="room-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1400&q=80"
+                alt="Premium hotel room interior"
+              />
+            </div>
+
+            <div class="room-card">
+              <h3>Deluxe Villa</h3>
+              <p>
+                Spacious comfort with warm tones and a premium, polished guest
+                experience.
+              </p>
+            </div>
+          </div>
+
+          <div class="room-pagination" aria-label="Room pagination">
+            <span class="page-dot active" data-index="0">1</span>
+            <span class="page-dot" data-index="1">2</span>
+            <span class="page-dot" data-index="2">3</span>
+            <span class="page-dot" data-index="3">4</span>
+          </div>
+        </div>
+      </main>
+
+      <section class="amenities-section">
+        <h2>Everything You Need – and Then Some</h2>
+        <p>
+          We offer a curated selection of leisure and lifestyle services to
+          ensure every stay is extraordinary.
+        </p>
+
+        <div class="image-grid">
+          <div class="image-card tall pool">
+            <img
+              src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+              alt="Poolside resort view"
+            />
+            <div class="hover-panel-content">
+              <h3>Pool &amp; Leisure</h3>
+              <p>Soak in the sun and enjoy a tranquil poolside escape.</p>
+            </div>
+          </div>
+
+          <div class="image-card short wellness">
+            <img
+              src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80"
+              alt="Wellness and lifestyle image"
+            />
+            <div class="hover-panel-content">
+              <h3>Wellness</h3>
+              <p>Rejuvenating experiences designed for total relaxation.</p>
+            </div>
+          </div>
+
+          <div class="image-card short dining">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+              alt="Dining experience"
+            />
+            <div class="hover-panel-content">
+              <h3>Dining</h3>
+              <p>Curated flavors and memorable meals in elegant settings.</p>
+            </div>
+          </div>
+
+          <div class="image-card tall event">
+            <img
+              src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=80"
+              alt="Luxury hotel room interior"
+            />
+            <div class="hover-panel-content">
+              <h3>Luxury Suites</h3>
+              <p>Refined comfort and elevated stays crafted for every guest.</p>
+            </div>
+          </div>
+        </div>
+
+        <a class="cta" href="#">View All Amenities <span>›</span></a>
+      </section>
+
+      <section class="testimonials-section">
+        <div class="testimonials-label">What Our Guests Are Saying</div>
+        <h2>Authentic Experiences, Shared Stories</h2>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p>
+              person with serious cleanliness issues I have never any hotel that
+              makes me as comfortable as Hotel Presidential. Top notch service
+              <span class="mini-icons">✦ ✦ ✦</span>
+              <br />
+              <span class="mini-text"
+                >nice rooms, nice location. Highly recommended.</span
+              >
+            </p>
+
+            <div class="reviewer">
+              <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80"
+                alt="Ibinabo Shadracki"
+              />
+              <span>Ibinabo Shadracki</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card highlight">
+            <p>
+              "Just had an amazing stay at Hotel Presidential! This place truly
+              looks like paradise and exceeded my expectations in every way. The
+              lodging facilities are top-notch, and their services are
+              excellent. Highly recommend for anyone looking for a comfortable
+              and luxurious stay."
+            </p>
+
+            <div class="reviewer">
+              <img
+                src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=80"
+                alt="Sunday Obi"
+              />
+              <span>Sunday Obi</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card">
+            <p>
+              "A beautiful place to have a real nice environment, good cost much
+              fun to enjoy around this visit these hotel"
+            </p>
+
+            <div class="reviewer">
+              <img
+                src="https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=200&q=80"
+                alt="Cais"
+              />
+              <span>Cais</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card highlight">
+            <p>
+              "Every detail felt premium from check-in to checkout. The staff
+              was warm, the room was elegant, and the atmosphere was exactly
+              what we hoped for for a relaxing weekend away."
+            </p>
+
+            <div class="reviewer">
+              <img
+                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80"
+                alt="Ada Chukwu"
+              />
+              <span>Ada Chukwu</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="location-section" aria-label="Hotel location">
+        <div class="location-header">Location &amp; Concierge Services</div>
+        <h2>Perfectly Positioned in Port Harcourt</h2>
+        <p>
+          Hotel Presidential on Aba Expressway is close to business hubs,
+          cultural spots, and nightlife, with airport shuttles and local tours
+          available.
+        </p>
+
+        <div class="map-panel">
+          <a
+            class="map-card"
+            href="https://goo.gl/maps/8kAtEUYKF4v6c8cFA"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Open location in Google Maps"
+          >
+            <iframe
+              src="https://www.google.com/maps?q=Limpopo%20Spring%20Hotel&output=embed"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Limpopo Spring Hotel location map"
+            ></iframe>
+
+            <div class="map-info-box">
+              <div class="map-hotel-name">Limpopo Spring Hotel</div>
+              <div class="map-address">Port Harcourt, Nigeria</div>
+              <div class="map-rating">★ 4.2 <span>(5,594)</span></div>
+            </div>
+
+            <div class="map-road road-one"></div>
+            <div class="map-road road-two"></div>
+            <div class="map-road road-three"></div>
+            <div class="map-road road-four"></div>
+            <div class="map-road road-five"></div>
+
+            <div class="map-label label-one">Port Harcourt</div>
+            <div class="map-label label-two">Rumuokoro</div>
+            <div class="map-label label-three">Mile 4 Market</div>
+            <div class="map-label label-four">Market Square</div>
+
+            <div class="pin pin-main"><span>Limpopo Spring Hotel</span></div>
+            <div class="pin pin-small pin-left">1</div>
+            <div class="pin pin-small pin-right">2</div>
+            <div class="pin pin-small pin-bottom">3</div>
+            <div class="pin pin-small pin-top">4</div>
+          </a>
+
+          <aside class="location-summary">
+            <div class="quick-info">
+              <div class="quick-info-row">
+                <span class="quick-icon phone">☎</span>
+                <span>+234 806 1367 403</span>
+              </div>
+              <div class="quick-info-row">
+                <span class="quick-icon pin">⌖</span>
+                <span>Biafra Street, New GRA, Port Harcourt</span>
+              </div>
+              <div class="quick-info-row">
+                <span class="quick-icon mail">✉</span>
+                <span>info@presidential-hotel.com</span>
+              </div>
+            </div>
+
+            <a
+              href="https://goo.gl/maps/8kAtEUYKF4v6c8cFA"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="directions-btn"
+              >Get Directions</a
+            >
+          </aside>
+        </div>
+      </section>
+    </div>
+
+    <!-- NEWSLETTER + FOOTER SECTION -->
+    <footer class="hotel-footer">
+      <!-- Newsletter -->
+      <section class="newsletter">
+        <h2>Stay in the Know</h2>
+
+        <p>
+          Join our mailing list to receive VIP event invitations, exclusive
+          seasonal offers, and the
+          <br />
+          latest news from LIMPOPO SPRING HOTEL.
+        </p>
+
+        <form
+          class="newsletter-form"
+          action="https://formsubmit.co/amoja122@gmail.com"
+          method="POST"
+        >
+          <input
+            type="email"
+            placeholder="Email Address"
+            aria-label="Email Address"
+          />
+
+          <button type="submit" aria-label="Subscribe">
+            <span>→</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Footer Links -->
+      <section class="footer-links">
+        <!-- Column 1 -->
+        <div class="footer-column">
+          <a href="#">About Us</a>
+          <a href="#">Rooms &amp; Suites</a>
+          <a href="#">Amenities</a>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-column">
+          <a href="#">Dining</a>
+          <a href="#">Meetings &amp; Events</a>
+          <a href="#">Blogs</a>
+        </div>
+
+        <!-- Divider -->
+        <div class="footer-divider"></div>
+
+        <!-- Column 3 -->
+        <div class="footer-column">
+          <a href="#">Contact Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms &amp; Conditions</a>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-column social-links">
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+        </div>
+      </section>
+
+      <!-- Copyright -->
+      <div class="copyright">
+        © 2026 LIMPOPO SPRING HOTEL. All rights reserved.
+      </div>
+    </footer>
+    <script src="hotel.js"></script>
+  </body>
+</html>
